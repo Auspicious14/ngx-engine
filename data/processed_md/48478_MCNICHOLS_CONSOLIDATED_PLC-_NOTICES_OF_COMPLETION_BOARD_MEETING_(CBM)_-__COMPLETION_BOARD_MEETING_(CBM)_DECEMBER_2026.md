@@ -1,0 +1,10 @@
+---
+company: "MCNICHOLS CONSOLIDATED PLC"
+title: "MCNICHOLS CONSOLIDATED PLC- NOTICES OF COMPLETION BOARD MEETING (CBM) - "
+category: "Financial_Result"
+date_submitted: "2026-12-01"
+source_file: "48478_MCNICHOLS_CONSOLIDATED_PLC-_NOTICES_OF_COMPLETION_BOARD_MEETING_(CBM)_-__COMPLETION_BOARD_MEETING_(CBM)_DECEMBER_2026.pdf"
+parsed_at: "2026-12-02T15:23:55.657522"
+---
+
+[No extractable text — likely a scanned image PDF]
