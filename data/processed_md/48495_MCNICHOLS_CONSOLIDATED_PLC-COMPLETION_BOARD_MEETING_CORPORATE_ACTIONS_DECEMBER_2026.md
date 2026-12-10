@@ -1,0 +1,10 @@
+---
+company: "MCNICHOLS CONSOLIDATED PLC"
+title: "MCNICHOLS CONSOLIDATED PLC-COMPLETION BOARD MEETING"
+category: "Financial_Result"
+date_submitted: "2026-12-01"
+source_file: "48495_MCNICHOLS_CONSOLIDATED_PLC-COMPLETION_BOARD_MEETING_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+parsed_at: "2026-12-10T08:00:41.672833"
+---
+
+[No extractable text — likely a scanned image PDF]
