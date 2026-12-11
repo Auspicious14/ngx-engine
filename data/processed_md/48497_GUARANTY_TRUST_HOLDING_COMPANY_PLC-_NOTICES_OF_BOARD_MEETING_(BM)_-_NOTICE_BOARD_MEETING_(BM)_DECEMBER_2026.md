@@ -1,0 +1,10 @@
+---
+company: "GUARANTY TRUST HOLDING COMPANY PLC"
+title: "GUARANTY TRUST HOLDING COMPANY PLC- NOTICES OF BOARD MEETING (BM) - NOTICE"
+category: "Financial_Result"
+date_submitted: "2026-12-01"
+source_file: "48497_GUARANTY_TRUST_HOLDING_COMPANY_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf"
+parsed_at: "2026-12-11T09:32:06.462622"
+---
+
+[No extractable text — likely a scanned image PDF]
