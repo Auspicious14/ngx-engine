@@ -1,0 +1,10 @@
+---
+company: "CRITICAL MINERALS FINANCING CORP PLC"
+title: "CRITICAL MINERALS FINANCING CORP PLC-PRESS RELEASE"
+category: "Financial_Result"
+date_submitted: "2026-12-01"
+source_file: "48521_CRITICAL_MINERALS_FINANCING_CORP_PLC-PRESS_RELEASE_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+parsed_at: "2026-12-17T22:38:44.271079"
+---
+
+[No extractable text — likely a scanned image PDF]

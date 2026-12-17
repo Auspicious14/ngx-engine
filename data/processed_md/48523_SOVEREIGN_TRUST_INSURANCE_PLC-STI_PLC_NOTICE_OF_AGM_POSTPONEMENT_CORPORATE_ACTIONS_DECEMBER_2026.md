@@ -1,0 +1,10 @@
+---
+company: "SOVEREIGN TRUST INSURANCE PLC"
+title: "SOVEREIGN TRUST INSURANCE PLC-STI PLC NOTICE OF AGM POSTPONEMENT"
+category: "Financial_Result"
+date_submitted: "2026-12-01"
+source_file: "48523_SOVEREIGN_TRUST_INSURANCE_PLC-STI_PLC_NOTICE_OF_AGM_POSTPONEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+parsed_at: "2026-12-17T22:38:44.230133"
+---
+
+[No extractable text — likely a scanned image PDF]
