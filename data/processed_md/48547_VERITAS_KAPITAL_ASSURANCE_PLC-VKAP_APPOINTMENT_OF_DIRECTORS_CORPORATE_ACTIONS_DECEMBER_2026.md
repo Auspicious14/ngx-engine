@@ -1,0 +1,10 @@
+---
+company: "VERITAS KAPITAL ASSURANCE PLC"
+title: "VERITAS KAPITAL ASSURANCE PLC-VKAP APPOINTMENT OF DIRECTORS"
+category: "Financial_Result"
+date_submitted: "2026-12-01"
+source_file: "48547_VERITAS_KAPITAL_ASSURANCE_PLC-VKAP_APPOINTMENT_OF_DIRECTORS_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+parsed_at: "2026-12-24T23:19:55.425541"
+---
+
+[No extractable text — likely a scanned image PDF]
